@@ -1,5 +1,7 @@
 # Polyskills
 
+## Don't use this, it's woefully out of date. Use [scarnecchia/polyskills](https://github.com/scarnecchia/polyskills) instead.
+
 <img src="logo.png" alt="Polyskills logo" width="400" height="400">
 
 A curated collection of reusable [Polytoken](https://polytoken.dev/) skills, subagents and facets.
